@@ -1,0 +1,24 @@
+{
+  "name": "@zenworr/pi-processes",
+  "version": "0.1.0",
+  "description": "Session-local background shell processes for Pi.",
+  "license": "MIT",
+  "repository": "github:zenworr/pi-processes",
+  "keywords": [
+    "pi-package"
+  ],
+  "private": true,
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./processes.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
