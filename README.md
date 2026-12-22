@@ -1,9 +1,8 @@
 # pi-processes
 
-This extension is archived. Use [Pi Background](https://github.com/zenworr/pi-background) instead.
+> [!NOTE]
+> **Archived.** Use [Jobs](https://github.com/zenworr/bitter-pi/blob/main/docs/jobs.md) in [Bitter Pi](https://github.com/zenworr/bitter-pi) to run shell commands in the background. Start a command with `job_run`, inspect it in `/jobs` and use `stop` to cancel it.
 
 ```sh
-pi install git:github.com/zenworr/pi-background@main
+pi install git:github.com/zenworr/bitter-pi
 ```
-
-Use `background_run` to start a shell job, `background_read` to read its output and exit status, and `background_cancel` to stop it. Set `wakeOnExit: true` when starting a job to resume Pi when it finishes.
